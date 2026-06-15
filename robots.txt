@@ -1,0 +1,10 @@
+# Block all search-engine crawlers from this site.
+# NOTE: On GitHub Pages, robots.txt is only honored when served from the domain
+# root (e.g. theodore-roosevelt-presidential-library.github.io/robots.txt).
+# This file is part of a PROJECT page served under /TRRetroGame/, so crawlers
+# may not read it here — the <meta name="robots" content="noindex"> tag in
+# index.html is what actually keeps the game out of search results. To block the
+# whole domain via robots.txt, place this file in the org's root Pages repo
+# (a repo named "theodore-roosevelt-presidential-library.github.io").
+User-agent: *
+Disallow: /
