@@ -96,7 +96,7 @@
        then paste the result as codeEnc below. (Decode/check with atob(codeEnc).)
      ========================================================================== */
   const REWARD = {
-    codeEnc: "VFJORDE4ODM=",                   // base64 of the promo code
+    codeEnc: "VFJORDE4ODMtMjY=",                 // base64 of the promo code
     get code(){ try { return atob(this.codeEnc); } catch(e){ return ""; } },
     headline: "YOU COMPLETED THE JOURNEY!",
     offer: "1 FREE youth admission with a paid adult ticket",
